@@ -1,0 +1,6 @@
+{
+  "name": "STUDENT 1",
+  "description": "Multi-module commercial English Learning System including Numbers, Ordinals, Dates & Time, Colors, Sports, Instruments, Professions, Family, Classroom, Places, Weather, Wildlife, Fruits, Vegetables, Food & Pantry, Tastes & Cooking, Clothing & Accessories, Body & Human Anatomy, and Daily Routine & Commands. Features custom vocal pronunciation engines, three specialized play modes, automatic spelling, correct write practice loops, and interactive exam settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
